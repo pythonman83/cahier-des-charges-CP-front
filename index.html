@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cahier des charges du projet CHRONO PRESTIGE — Formation DWWM CCP1 niveau 5 chez MODE 83, Draguignan. Guide complet pour réaliser un site web de haute horlogerie de luxe en HTML5, CSS3, Bootstrap 5.3.0 et JavaScript." />
+  <meta name="keywords" content="cahier des charges, DWWM, CCP1, développement web, HTML5, CSS3, Bootstrap 5.3, JavaScript, formation, MODE 83, Draguignan, titre professionnel niveau 5" />
+  <meta name="author" content="Jean-Claude Lugo — MODE 83" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <link rel="canonical" href="https://mode83.fr/cahier-des-charges-chrono-prestige" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cahier des Charges CHRONO PRESTIGE — Formation DWWM CCP1 · MODE 83" />
+  <meta property="og:description" content="Cahier des charges complet du projet CHRONO PRESTIGE pour les stagiaires DWWM CCP1 chez MODE 83, Draguignan." />
+  <meta property="og:locale" content="fr_FR" />
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+  <!-- Bootstrap 5.3.0 CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" crossorigin="anonymous" />
+  <!-- Bootstrap Icons 1.11.3 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" crossorigin="anonymous" />
+  <!-- Google Fonts — Luxury Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cahier des Charges CHRONO PRESTIGE — Formation DWWM CCP1",
+    "description": "Cahier des charges du projet de développement web pour les stagiaires DWWM CCP1 de MODE 83, Draguignan.",
+    "inLanguage": "fr-FR",
+    "author": {
+      "@type": "Person",
+      "name": "Jean-Claude Lugo",
+      "jobTitle": "Formateur & Médiateur Numérique"
+    },
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "MODE 83",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Draguignan",
+        "addressRegion": "Var",
+        "addressCountry": "FR"
+      },
+      "foundingDate": "1990"
+    },
+    "educationalLevel": "Niveau 5 (BAC+2)",
+    "about": {
+      "@type": "Course",
+      "name": "Développeur Web et Web Mobile — CCP1",
+      "description": "Réaliser des interfaces utilisateur web statiques et adaptables"
+    }
+  }
+  </script>
+
+  <!-- Favicon principal -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+
+  <!-- Version haute résolution -->
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192x192.png">
+
+  <!-- Option WebP moderne -->
+  <link rel="icon" type="image/webp" href="images/favicon.webp">
+
+  <!-- Compatibilité Apple -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180x180.png">
+
+
+
+  <title>Cahier des charges — CHRONO PRESTIGE · Formation DWWM CCP1 · MODE 83</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== SKIP NAVIGATION (Accessibility) ===== -->
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <!-- ================================================================
+       HEADER / NAVIGATION PRINCIPALE
+  ================================================================ -->
+  <header id="main-header" role="banner">
+    <nav class="navbar navbar-expand-lg py-2 py-lg-0" aria-label="Navigation principale" role="navigation">
+      <div class="container">
+
+        <!-- Brand -->
+        <a class="navbar-brand-wrap d-flex align-items-center gap-2 text-decoration-none py-2" href="#section-intro" aria-label="MODE 83 — Retour à l'introduction">
+          <div aria-hidden="true" style="width:36px;height:36px;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="#C9A84C" stroke-width="1.5"/>
+              <circle cx="12" cy="12" r="1.5" fill="#C9A84C"/>
+              <line x1="12" y1="12" x2="12" y2="6" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="12" y1="12" x2="15.5" y2="14" stroke="#C9A84C" stroke-width="1" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="brand-main">Mode <em>83</em></span>
+            <span class="brand-sub">Centre de formation numérique</span>
+          </div>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Ouvrir le menu de navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav Links -->
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-1 py-2 py-lg-0" role="list">
+            <li class="nav-item" role="listitem"><a class="nav-link-luxury" href="#section-contexte">Contexte</a></li>
+            <li class="nav-item" role="listitem"><a class="nav-link-luxury" href="#section-projet">Projet</a></li>
+            <li class="nav-item" role="listitem"><a class="nav-link-luxury" href="#section-technologies">Technologies</a></li>
+            <li class="nav-item" role="listitem"><a class="nav-link-luxury" href="#section-fonctionnalites">Fonctionnalités</a></li>
+            <li class="nav-item" role="listitem"><a class="nav-link-luxury" href="#section-ccp1">CCP1</a></li>
+            <li class="nav-item" role="listitem"><a class="nav-link-luxury" href="#section-ressources">Ressources</a></li>
+            <li class="nav-item" role="listitem"><a class="nav-link-luxury" href="#section-livrables">Livrables</a></li>
+            <li class="nav-item" role="listitem"><a class="nav-link-luxury" href="#section-conclusion">Conclusion</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================================================================
+       MAIN CONTENT
+  ================================================================ -->
+  <main id="main-content" role="main">
+
+    <!-- ============================================================
+         SECTION 1 — HÉROS / INTRODUCTION
+    ============================================================ -->
+    <section id="section-intro" class="section-wrap" aria-labelledby="hero-title" role="region">
+      <div class="container position-relative" style="z-index:1">
+        <div class="row align-items-center gy-5">
+
+          <!-- Text column -->
+          <div class="col-lg-7">
+            <div class="hero-eyebrow mb-4">
+              <i class="bi bi-award" aria-hidden="true"></i>
+              <span>Titre Professionnel · Niveau 5 · CCP1</span>
+            </div>
+
+            <div class="label-caps mb-2">Cahier des charges officiel</div>
+
+            <h1 class="hero-title mb-3" id="hero-title">
+              <span class="accent">Chrono</span><br>
+              <span style="color:var(--ivory)">Prestige</span>
+            </h1>
+
+            <div class="gold-line gold-line-left mb-4" role="presentation"></div>
+
+            <p class="hero-subtitle mb-4">
+              Votre première page web de haute horlogerie, construite de vos propres mains.<br>
+              De la ligne de code initiale à la mise en ligne : un voyage vers l'excellence numérique.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2 mb-5">
+              <span class="hero-meta-chip"><i class="bi bi-building" aria-hidden="true"></i> MODE 83 · Draguignan</span>
+              <span class="hero-meta-chip"><i class="bi bi-people" aria-hidden="true"></i> Seul ou en binôme</span>
+              <span class="hero-meta-chip"><i class="bi bi-code-slash" aria-hidden="true"></i> DWWM · Formation initiale</span>
+              <span class="hero-meta-chip"><i class="bi bi-laptop" aria-hidden="true"></i> 100 % Front-End</span>
+            </div>
+
+            <a class="btn btn-lg d-inline-flex align-items-center gap-2 mb-2" href="#section-contexte"
+               style="background:linear-gradient(135deg,var(--gold-dark),var(--gold),var(--gold-light));color:var(--obsidian);font-family:var(--font-sans);font-size:0.85rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;border:none;border-radius:var(--radius);padding:0.8rem 2rem;text-decoration:none;transition:box-shadow 0.3s,transform 0.3s"
+               onmouseover="this.style.boxShadow='0 8px 30px rgba(201,168,76,0.5)';this.style.transform='translateY(-2px)'"
+               onmouseout="this.style.boxShadow='';this.style.transform=''">
+              <i class="bi bi-play-circle" aria-hidden="true"></i>
+              Commencer le projet
+            </a>
+          </div>
+
+          <!-- Clock SVG column -->
+          <div class="col-lg-5 text-center" aria-hidden="true">
+            <svg class="hero-clock-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration d'une montre de luxe">
+              <!-- Outer ring -->
+              <circle cx="100" cy="100" r="96" fill="none" stroke="rgba(201,168,76,0.15)" stroke-width="1.5"/>
+              <circle cx="100" cy="100" r="88" fill="none" stroke="rgba(201,168,76,0.1)" stroke-width="0.5"/>
+              <!-- Face -->
+              <circle cx="100" cy="100" r="84" fill="rgba(26,26,30,0.95)"/>
+              <circle cx="100" cy="100" r="84" fill="none" stroke="rgba(201,168,76,0.35)" stroke-width="1"/>
+              <!-- Hour markers -->
+              <g stroke="#C9A84C" stroke-linecap="round">
+                <line x1="100" y1="18" x2="100" y2="28" stroke-width="2.5" transform="rotate(0   100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="28" stroke-width="2.5" transform="rotate(90  100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="28" stroke-width="2.5" transform="rotate(180 100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="28" stroke-width="2.5" transform="rotate(270 100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="24" stroke-width="1" transform="rotate(30  100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="24" stroke-width="1" transform="rotate(60  100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="24" stroke-width="1" transform="rotate(120 100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="24" stroke-width="1" transform="rotate(150 100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="24" stroke-width="1" transform="rotate(210 100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="24" stroke-width="1" transform="rotate(240 100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="24" stroke-width="1" transform="rotate(300 100 100)"/>
+                <line x1="100" y1="18" x2="100" y2="24" stroke-width="1" transform="rotate(330 100 100)"/>
+              </g>
+              <!-- Brand text -->
+              <text x="100" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="rgba(201,168,76,0.7)" letter-spacing="3">CHRONO</text>
+              <text x="100" y="82" text-anchor="middle" font-family="Georgia,serif" font-size="5" fill="rgba(201,168,76,0.5)" letter-spacing="2">PRESTIGE</text>
+              <!-- Inner decoration -->
+              <circle cx="100" cy="100" r="40" fill="none" stroke="rgba(201,168,76,0.08)" stroke-width="0.5"/>
+              <!-- Hands — coordonnées mises à jour en temps réel par JS (sin/cos, heure française) -->
+              <line id="line-hour"   x1="100" y1="100" x2="100" y2="62"  stroke="rgba(201,168,76,0.9)"  stroke-width="3"   stroke-linecap="round"/>
+              <line id="line-minute" x1="100" y1="100" x2="100" y2="30"  stroke="rgba(232,201,122,0.9)" stroke-width="2"   stroke-linecap="round"/>
+              <line id="line-second" x1="100" y1="115" x2="100" y2="24"  stroke="#E8C97A"               stroke-width="0.8" stroke-linecap="round"/>
+              <!-- Center dot -->
+              <circle cx="100" cy="100" r="4" fill="var(--gold)"/>
+              <circle cx="100" cy="100" r="2" fill="rgba(10,10,11,0.8)"/>
+            </svg>
+
+            <!-- Quote below clock -->
+            <p class="display-serif mt-3" style="font-size:clamp(1rem,2vw,1.15rem);color:var(--silver);font-style:italic;letter-spacing:0.06em">
+              « L'excellence n'est pas une destination,<br>c'est un code que l'on écrit chaque jour. »
+            </p>
+          </div>
+
+        </div><!-- /row -->
+
+        <!-- Scroll hint -->
+        <div class="text-center mt-5 pt-2 d-none d-md-block">
+          <a href="#section-contexte" class="hero-scroll-hint text-decoration-none" aria-label="Défiler vers le contexte pédagogique">
+            <span>Découvrir</span>
+            <i class="bi bi-chevron-double-down" aria-hidden="true"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2 — CONTEXTE PÉDAGOGIQUE
+    ============================================================ -->
+    <section id="section-contexte" class="section-wrap" aria-labelledby="contexte-title" role="region">
+      <div class="container">
+
+        <div class="row section-intro">
+          <div class="col-lg-8 mx-auto text-center">
+            <div class="label-caps mb-2 fade-in" aria-hidden="true">Section I</div>
+            <h2 class="section-title mb-2 fade-in fade-in-delay-1" id="contexte-title">Contexte pédagogique</h2>
+            <div class="gold-line mb-3 fade-in fade-in-delay-2" role="presentation"></div>
+            <p class="section-subtitle fade-in fade-in-delay-3">Ce que vous allez apprendre, pourquoi et comment vous serez évalués</p>
+          </div>
+        </div>
+
+        <!-- Context cards row -->
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-xl-3 fade-in">
+            <article class="luxury-card">
+              <div class="card-icon" aria-hidden="true"><i class="bi bi-building"></i></div>
+              <h3 class="card-title-sm">MODE 83</h3>
+              <p class="card-body-text">Centre de formation numérique créé en 1990, basé à Draguignan (Var). <br> Spécialisé dans les métiers du numérique, <br> le développement web et la médiation digitale depuis plus de 30 ans.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 fade-in fade-in-delay-1">
+            <article class="luxury-card">
+              <div class="card-icon" aria-hidden="true"><i class="bi bi-mortarboard"></i></div>
+              <h3 class="card-title-sm">Formation DWWM</h3>
+              <p class="card-body-text">Développeur Web et Web Mobile — Titre Professionnel de niveau 5 <br> (équivalent BTS/BAC+2), reconnu par l'État et délivré par le Ministère du Travail.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 fade-in fade-in-delay-2">
+            <article class="luxury-card">
+              <div class="card-icon" aria-hidden="true"><i class="bi bi-patch-check"></i></div>
+              <h3 class="card-title-sm">CCP1 — Objectif</h3>
+              <p class="card-body-text">Valider le Certificat de Compétences Professionnelles n°1 : réaliser des interfaces utilisateur web statiques et adaptables avec du HTML5, CSS3 et JavaScript.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 fade-in fade-in-delay-3">
+            <article class="luxury-card">
+              <div class="card-icon" aria-hidden="true"><i class="bi bi-people"></i></div>
+              <h3 class="card-title-sm">Pour qui ?</h3>
+              <p class="card-body-text">Ce projet est conçu pour des stagiaires débutants. <br> Aucune ligne de code ne vous est fournie : vous construisez tout, de A à Z, seul ou à deux, avec les ressources fournies.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Citation pédagogique -->
+        <div class="row fade-in">
+          <div class="col-lg-10 mx-auto">
+            <blockquote class="luxury-quote">
+              <p>La seule manière d'apprendre le développement web est de faire. <br> Chaque erreur de console, chaque propriété CSS mal orthographiée, chaque boucle JavaScript qui tourne dans le vide est une leçon qui s'imprime dans votre mémoire de développeur pour toujours.</p>
+              <cite>— Jean-Claude Lugo, Formateur DWWM · MODE 83</cite>
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- Prérequis & modalités -->
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 fade-in">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-check2-circle text-warning me-2" aria-hidden="true"></i>Pré-requis</h3>
+              <ul class="check-list" aria-label="Liste des pré-requis">
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Avoir suivi le cours HTML5 de base fourni par votre formateur</span></li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Avoir suivi le cours CSS3 (sélecteurs, modèle de boîte, flexbox)</span></li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Savoir utiliser les Chrome DevTools (onglet Elements)</span></li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Avoir un éditeur de code installé (VS Code recommandé)</span></li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Disposer d'une connexion internet pour accéder aux ressources</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 fade-in fade-in-delay-2">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-calendar3 text-warning me-2" aria-hidden="true"></i>Modalités de travail</h3>
+              <ul class="check-list" aria-label="Modalités de travail">
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Travail <strong style="color:var(--ivory)">individuel ou en binôme</strong> (2 stagiaires maximum)</span></li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Utilisation autorisée : cours, MDN, documentation officielle, IA assistante</span></li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Interdiction de copier-coller un projet existant en ligne sans comprendre</span></li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Versionning Git recommandé (1 commit par fonctionnalité)</span></li>
+                <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Présentation orale de 5 à 10 minutes devant le groupe à la fin</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3 — PRÉSENTATION DU PROJET
+    ============================================================ -->
+    <section id="section-projet" class="section-wrap" aria-labelledby="projet-title" role="region">
+      <div class="container">
+
+        <div class="row section-intro">
+          <div class="col-lg-8 mx-auto text-center">
+            <div class="label-caps mb-2 fade-in" aria-hidden="true">Section II</div>
+            <h2 class="section-title mb-2 fade-in fade-in-delay-1" id="projet-title">Le Projet : Chrono Prestige</h2>
+            <div class="gold-line mb-3 fade-in fade-in-delay-2" role="presentation"></div>
+            <p class="section-subtitle fade-in fade-in-delay-3">Site web de haute horlogerie pour une maison fictive de montres de luxe</p>
+          </div>
+        </div>
+
+        <div class="row g-5 align-items-start">
+
+          <!-- Brief client -->
+          <div class="col-lg-7 fade-in">
+            <div class="label-caps mb-3" aria-hidden="true" style="color:var(--silver)">Brief Client</div>
+            <h3 class="section-title mb-3" style="font-size:clamp(1.3rem,3vw,1.9rem)">La Maison Chrono Prestige</h3>
+            <p style="font-size:1rem;color:var(--pearl);line-height:1.8;margin-bottom:1.25rem">
+              CHRONO PRESTIGE est une maison horlogère fictive fondée en 1892. <br> Elle incarne l'alliance entre l'art de la mécanique de précision et l'esthétique du luxe contemporain. <br> Votre mission : concevoir et développer <strong style="color:var(--ivory)">son site web officiel</strong>, une vitrine numérique à la hauteur de son prestige.
+            </p>
+            <p style="font-size:1rem;color:var(--pearl);line-height:1.8;margin-bottom:1.5rem">
+              Le site doit projeter une image d'excellence absolue : palette sombre avec des accents dorés, typographie soignée, interactions fluides et catalogue de produits élégant. <br> Le visiteur doit ressentir le luxe dès les premières secondes.
+            </p>
+
+            <h4 class="card-title-sm mb-3" style="font-size:1.1rem">Identité visuelle imposée</h4>
+            <div class="row g-2 mb-4">
+              <!-- Color palette -->
+              <div class="col-12">
+                <div class="d-flex flex-wrap gap-2" role="list" aria-label="Palette de couleurs">
+                  <div role="listitem" style="display:flex;align-items:center;gap:0.5rem;background:var(--carbon);border:var(--border-subtle);border-radius:var(--radius);padding:0.45rem 0.8rem">
+                    <span style="width:18px;height:18px;border-radius:3px;background:#C9A84C;display:inline-block;flex-shrink:0" aria-hidden="true"></span>
+                    <span style="font-size:1rem;color:var(--pearl);font-family:var(--font-sans)">Or — <code style="color:var(--gold-light)">#C9A84C</code></span>
+                  </div>
+                  <div role="listitem" style="display:flex;align-items:center;gap:0.5rem;background:var(--carbon);border:var(--border-subtle);border-radius:var(--radius);padding:0.45rem 0.8rem">
+                    <span style="width:18px;height:18px;border-radius:3px;background:#0A0A0B;border:1px solid #333;display:inline-block;flex-shrink:0" aria-hidden="true"></span>
+                    <span style="font-size:1rem;color:var(--pearl);font-family:var(--font-sans)">Obsidian — <code style="color:var(--gold-light)">#0A0A0B</code></span>
+                  </div>
+                  <div role="listitem" style="display:flex;align-items:center;gap:0.5rem;background:var(--carbon);border:var(--border-subtle);border-radius:var(--radius);padding:0.45rem 0.8rem">
+                    <span style="width:18px;height:18px;border-radius:3px;background:#1A1A1E;border:1px solid #333;display:inline-block;flex-shrink:0" aria-hidden="true"></span>
+                    <span style="font-size:1rem;color:var(--pearl);font-family:var(--font-sans)">Carbon — <code style="color:var(--gold-light)">#1A1A1E</code></span>
+                  </div>
+                  <div role="listitem" style="display:flex;align-items:center;gap:0.5rem;background:var(--carbon);border:var(--border-subtle);border-radius:var(--radius);padding:0.45rem 0.8rem">
+                    <span style="width:18px;height:18px;border-radius:3px;background:#DCDCE8;display:inline-block;flex-shrink:0" aria-hidden="true"></span>
+                    <span style="font-size:1rem;color:var(--pearl);font-family:var(--font-sans)">Perle — <code style="color:var(--gold-light)">#DCDCE8</code></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h4 class="card-title-sm mb-2" style="font-size:1.1rem">Typographie Google Fonts</h4>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="tech-badge"><i class="bi bi-type" aria-hidden="true"></i> Playfair Display (titres)</span>
+              <span class="tech-badge"><i class="bi bi-type" aria-hidden="true"></i> Cormorant Garamond (sous-titres)</span>
+              <span class="tech-badge"><i class="bi bi-type" aria-hidden="true"></i> Montserrat (corps de texte)</span>
+            </div>
+          </div>
+
+          <!-- Site map sidebar -->
+          <div class="col-lg-5 fade-in fade-in-delay-2">
+            <div class="luxury-card">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-map text-warning me-2" aria-hidden="true"></i>Architecture du site</h3>
+              <p style="font-size:1rem;color:var(--silver);margin-bottom:1rem">Le site CHRONO PRESTIGE se compose des sections suivantes, toutes contenues dans <strong style="color:var(--ivory)">un fichier HTML unique</strong> :</p>
+              <ul class="luxury-list" aria-label="Sections du site">
+                <li><strong style="color:var(--ivory)">Header</strong> — Navigation fixe avec logo et liens ancre</li>
+                <li><strong style="color:var(--ivory)">Hero</strong> — Section d'accueil avec accroche visuelle et CTA</li>
+                <li><strong style="color:var(--ivory)">À propos</strong> — Histoire et valeurs de la maison</li>
+                <li><strong style="color:var(--ivory)">Collection</strong> — Catalogue de montres avec filtres</li>
+                <li><strong style="color:var(--ivory)">Savoir-faire</strong> — Présentation des atouts techniques</li>
+                <li><strong style="color:var(--ivory)">Contact</strong> — Formulaire et informations pratiques</li>
+                <li><strong style="color:var(--ivory)">Footer</strong> — Plan du site, mentions légales, réseaux</li>
+              </ul>
+              <div class="mt-3 p-3 rounded-2" style="background:rgba(201,168,76,0.06);border:var(--border-gold)">
+                <p style="font-size:1rem;color:var(--pearl);margin:0">
+                  <i class="bi bi-info-circle text-warning me-1" aria-hidden="true"></i>
+                  <strong style="color:var(--gold)">Bonus :</strong> Interface d'administration pour gérer le catalogue (modal Bootstrap + localStorage).
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /row -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4 — TECHNOLOGIES REQUISES
+    ============================================================ -->
+    <section id="section-technologies" class="section-wrap" aria-labelledby="tech-title" role="region">
+      <div class="container">
+
+        <div class="row section-intro">
+          <div class="col-lg-8 mx-auto text-center">
+            <div class="label-caps mb-2 fade-in" aria-hidden="true">Section III</div>
+            <h2 class="section-title mb-2 fade-in fade-in-delay-1" id="tech-title">Technologies requises</h2>
+            <div class="gold-line mb-3 fade-in fade-in-delay-2" role="presentation"></div>
+            <p class="section-subtitle fade-in fade-in-delay-3">La pile technique exacte à maîtriser pour valider le CCP1</p>
+          </div>
+        </div>
+
+        <!-- Technologies accordion -->
+        <div class="row">
+          <div class="col-lg-10 mx-auto">
+            <div class="accordion luxury-accordion" id="techAccordion">
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tech-html" aria-expanded="true" aria-controls="tech-html">
+                    <span style="color:var(--gold);margin-right:0.75rem;font-size:1.1rem">①</span>
+                    HTML5 Sémantique
+                  </button>
+                </h3>
+                <div id="tech-html" class="accordion-collapse collapse show" data-bs-parent="#techAccordion">
+                  <div class="accordion-body">
+                    <p>HTML5 est le langage de structure de toutes les pages web. <br> Pour ce projet, vous devez utiliser des <strong style="color:var(--ivory)">balises sémantiques</strong> qui donnent du sens au contenu :</p>
+                    <ul>
+                      <li><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer&gt;</code> — structure de page</li>
+                      <li><code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code> — organisation du contenu</li>
+                      <li><code>&lt;h1&gt;</code> à <code>&lt;h6&gt;</code> — hiérarchie des titres (un seul <code>&lt;h1&gt;</code> par page)</li>
+                      <li><code>&lt;figure&gt;</code> / <code>&lt;figcaption&gt;</code> pour les images illustratives</li>
+                      <li>Attributs ARIA (<code>role</code>, <code>aria-label</code>, <code>aria-labelledby</code>) pour l'accessibilité</li>
+                      <li>Attribut <code>alt</code> descriptif sur toutes les images</li>
+                      <li>Méta-données SEO : <code>description</code>, <code>keywords</code>, <code>og:title</code></li>
+                      <li>Données structurées JSON-LD pour Google (Schema.org)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tech-css" aria-expanded="false" aria-controls="tech-css">
+                    <span style="color:var(--gold);margin-right:0.75rem;font-size:1.1rem">②</span>
+                    CSS3 avancé
+                  </button>
+                </h3>
+                <div id="tech-css" class="accordion-collapse collapse" data-bs-parent="#techAccordion">
+                  <div class="accordion-body">
+                    <p>Le CSS3 donne la vie et le style à votre page. <br> Pour ce projet luxueux, vous exploiterez :</p>
+                    <ul>
+                      <li><strong style="color:var(--ivory)">Variables CSS</strong> (<code>:root { --gold: #C9A84C; }</code>) pour une palette cohérente et maintenable</li>
+                      <li><strong style="color:var(--ivory)">Flexbox</strong> et <strong style="color:var(--ivory)">CSS Grid</strong> pour les mises en page complexes</li>
+                      <li><strong style="color:var(--ivory)">Media queries</strong> pour le responsive (mobile-first)</li>
+                      <li><strong style="color:var(--ivory)">Pseudo-éléments</strong> <code>::before</code> et <code>::after</code> pour les décorations</li>
+                      <li><strong style="color:var(--ivory)">Transitions et animations</strong> (<code>transition</code>, <code>@keyframes</code>)</li>
+                      <li><strong style="color:var(--ivory)">Fonctions CSS</strong> : <code>clamp()</code>, <code>calc()</code>, <code>min()</code>, <code>max()</code></li>
+                      <li><strong style="color:var(--ivory)">Glassmorphism</strong> : <code>backdrop-filter: blur()</code></li>
+                      <li>Gestion des contrastes WCAG 2.2 — ratio minimum 4.5:1 pour le texte normal, 3:1 pour le grand texte</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tech-bootstrap" aria-expanded="false" aria-controls="tech-bootstrap">
+                    <span style="color:var(--gold);margin-right:0.75rem;font-size:1.1rem">③</span>
+                    Bootstrap 5.3.0
+                  </button>
+                </h3>
+                <div id="tech-bootstrap" class="accordion-collapse collapse" data-bs-parent="#techAccordion">
+                  <div class="accordion-body">
+                    <p>Bootstrap est le framework CSS le plus populaire au monde. <br> La version 5.3.0 n'utilise plus jQuery et introduit les thèmes clair/sombre natifs :</p>
+                    <ul>
+                      <li><strong style="color:var(--ivory)">Système de grille</strong> : <code>container</code>, <code>row</code>, <code>col-*</code> (12 colonnes)</li>
+                      <li><strong style="color:var(--ivory)">Composants</strong> : Navbar, Modal, Carousel, Accordion, Toast, Offcanvas</li>
+                      <li><strong style="color:var(--ivory)">Utilitaires</strong> : <code>d-flex</code>, <code>gap-*</code>, <code>text-*</code>, <code>bg-*</code>, <code>p-*</code>, <code>m-*</code></li>
+                      <li><strong style="color:var(--ivory)">Breakpoints</strong> : xs (0), sm (576px), md (768px), lg (992px), xl (1200px), xxl (1400px)</li>
+                      <li><strong style="color:var(--ivory)">Scrollspy</strong> pour surligner le lien de navigation actif au défilement</li>
+                      <li>Import via CDN : <code>cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/</code></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tech-js" aria-expanded="false" aria-controls="tech-js">
+                    <span style="color:var(--gold);margin-right:0.75rem;font-size:1.1rem">④</span>
+                    JavaScript ES6+ (Vanilla)
+                  </button>
+                </h3>
+                <div id="tech-js" class="accordion-collapse collapse" data-bs-parent="#techAccordion">
+                  <div class="accordion-body">
+                    <p>JavaScript apporte l'interactivité à votre page. <br> Vous utiliserez du JavaScript moderne (ES6+), sans framework ni bibliothèque externe :</p>
+                    <ul>
+                      <li><strong style="color:var(--ivory)">Sélection du DOM</strong> : <code>document.getElementById()</code>, <code>querySelector()</code></li>
+                      <li><strong style="color:var(--ivory)">Événements</strong> : <code>addEventListener('click', fn)</code>, <code>scroll</code>, <code>submit</code></li>
+                      <li><strong style="color:var(--ivory)">Manipulation CSS</strong> : <code>classList.add/remove/toggle</code></li>
+                      <li><strong style="color:var(--ivory)">Scroll</strong> : <code>window.scrollY</code>, <code>window.scrollTo({ top: 0, behavior: 'smooth' })</code></li>
+                      <li><strong style="color:var(--ivory)">Intersection Observer API</strong> pour les animations au défilement</li>
+                      <li><strong style="color:var(--ivory)">Web Audio API</strong> pour les effets sonores du bouton ascenseur</li>
+                      <li><strong style="color:var(--ivory)">LocalStorage</strong> pour le panier et la persistance des données</li>
+                      <li>Validation de formulaire HTML5 + JS (pattern, required, custom messages)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tech-perf" aria-expanded="false" aria-controls="tech-perf">
+                    <span style="color:var(--gold);margin-right:0.75rem;font-size:1.1rem">⑤</span>
+                    Performance &amp; qualité (Lighthouse 100%)
+                  </button>
+                </h3>
+                <div id="tech-perf" class="accordion-collapse collapse" data-bs-parent="#techAccordion">
+                  <div class="accordion-body">
+                    <p>Votre page doit atteindre 100 % sur les 4 axes Lighthouse. Pour y parvenir :</p>
+                    <ul>
+                      <li><strong style="color:var(--ivory)">Performance</strong> : images optimisées (WebP), <code>loading="lazy"</code>, <code>rel="preconnect"</code> pour les CDN, pas de ressources bloquantes</li>
+                      <li><strong style="color:var(--ivory)">Accessibilité</strong> : contrastes ≥ 4.5:1 (WCAG 2.2 AA), tous les éléments interactifs ont un label, navigation au clavier fonctionnelle, lien « Aller au contenu » en première position</li>
+                      <li><strong style="color:var(--ivory)">SEO</strong> : balise <code>&lt;title&gt;</code> unique et descriptive, meta <code>description</code> &lt; 160 caractères, structure de titres logique, données structurées JSON-LD</li>
+                      <li><strong style="color:var(--ivory)">Bonnes pratiques</strong> : HTTPS, pas d'erreurs console, images avec dimensions explicites, charset UTF-8, viewport meta</li>
+                    </ul>
+                    <div class="mt-3 p-3 rounded-2" style="background:rgba(201,168,76,0.06);border:var(--border-gold)">
+                      <p style="margin:0;font-size:1rem"><i class="bi bi-lightbulb text-warning me-1" aria-hidden="true"></i> <strong style="color:var(--gold)">Astuce :</strong> <br> Ouvrez Chrome DevTools (F12) → onglet Lighthouse → cochez toutes les catégories → "Analyser le chargement de la page". <br> Corrigez jusqu'à 100 % sur les 4 axes !</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- /accordion -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5 — FONCTIONNALITÉS DÉTAILLÉES
+    ============================================================ -->
+    <section id="section-fonctionnalites" class="section-wrap" aria-labelledby="fonct-title" role="region">
+      <div class="container">
+
+        <div class="row section-intro">
+          <div class="col-lg-8 mx-auto text-center">
+            <div class="label-caps mb-2 fade-in" aria-hidden="true">Section IV</div>
+            <h2 class="section-title mb-2 fade-in fade-in-delay-1" id="fonct-title">Fonctionnalités à développer</h2>
+            <div class="gold-line mb-3 fade-in fade-in-delay-2" role="presentation"></div>
+            <p class="section-subtitle fade-in fade-in-delay-3">Le détail précis de chaque fonctionnalité interactive attendue</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-xl-4 fade-in">
+            <article class="luxury-card h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true"><i class="bi bi-layout-text-window"></i></div>
+                <h3 class="card-title-sm mb-0">Navigation Fixe</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités navigation">
+                <li>Logo + nom de la marque cliquable (ancre vers le haut)</li>
+                <li>Liens de navigation avec <em>scrollspy</em>  Bootstrap (lien actif surligné)</li>
+                <li>Effet glassmorphism au défilement (<code>backdrop-filter: blur</code>)</li>
+                <li>Menu hamburger responsive sur mobile avec <code>offcanvas</code> ou <code>collapse</code></li>
+                <li>Animation d'apparition de la bordure au scroll</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-1">
+            <article class="luxury-card h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true"><i class="bi bi-image"></i></div>
+                <h3 class="card-title-sm mb-0">Section Héros</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités héros">
+                <li>Hauteur pleine fenêtre (<code>min-height: 100svh</code>)</li>
+                <li>Titre principal animé (fade-in au chargement avec <code>@keyframes</code>)</li>
+                <li>Fond avec texture ou pattern CSS (pas d'image externe)</li>
+                <li>Bouton CTA « Découvrir la collection » avec hover premium</li>
+                <li>Indicateur de défilement animé (flèche rebondissante)</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-2">
+            <article class="luxury-card h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true"><i class="bi bi-grid-3x3-gap"></i></div>
+                <h3 class="card-title-sm mb-0">Catalogue de Montres</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités catalogue">
+                <li>Grille de cartes produits (minimum 6 montres fictives)</li>
+                <li>Filtres par catégorie (Sport, Dress, Diver…) avec JavaScript</li>
+                <li>Animation de filtrage : <code>transition</code> sur l'opacité et la hauteur</li>
+                <li>Badge « Nouveau » / « Exclusif » sur certaines montres</li>
+                <li>Affichage du prix formaté en euros</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 fade-in">
+            <article class="luxury-card h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true"><i class="bi bi-eye"></i></div>
+                <h3 class="card-title-sm mb-0">Modal Fiche Produit</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités modal">
+                <li>Ouverture d'un modal Bootstrap au clic sur une carte</li>
+                <li>Image agrandie + description complète de la montre</li>
+                <li>Spécifications techniques (diamètre, mouvement, étanchéité…)</li>
+                <li>Bouton « Ajouter au panier » dans le modal</li>
+                <li>Fermeture par clic en dehors ou touche Echap (Bootstrap natif)</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-1">
+            <article class="luxury-card h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true"><i class="bi bi-bag"></i></div>
+                <h3 class="card-title-sm mb-0">Panier Interactif</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités panier">
+                <li>Compteur d'articles dans la navigation (badge Bootstrap)</li>
+                <li>Offcanvas panier avec liste des articles ajoutés</li>
+                <li>Possibilité de supprimer un article du panier</li>
+                <li>Total calculé dynamiquement en JavaScript</li>
+                <li>Persistance via <code>localStorage</code> (panier conservé après F5)</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-2">
+            <article class="luxury-card h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true"><i class="bi bi-envelope"></i></div>
+                <h3 class="card-title-sm mb-0">Formulaire de Contact</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités formulaire">
+                <li>Champs : Nom, Prénom, Email, Téléphone, Message (tous requis)</li>
+                <li>Validation HTML5 (<code>required</code>, <code>type="email"</code>, <code>pattern</code>)</li>
+                <li>Messages d'erreur personnalisés via <code>setCustomValidity()</code></li>
+                <li>Toast Bootstrap de confirmation après envoi (simulé)</li>
+                <li>Réinitialisation du formulaire après soumission</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 fade-in">
+            <article class="luxury-card h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true"><i class="bi bi-arrow-up-circle"></i></div>
+                <h3 class="card-title-sm mb-0">Bouton Ascenseur (Retour Haut)</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités bouton retour">
+                <li>Apparaît uniquement après 300px de défilement</li>
+                <li>Animation d'entrée/sortie (<code>opacity</code> + <code>translateY</code>)</li>
+                <li>Son de départ (Web Audio API) au clic — montée de fréquence</li>
+                <li>Défilement fluide vers le haut (<code>behavior: 'smooth'</code>)</li>
+                <li>Son d'arrivée (ding d'ascenseur) <strong style="color:var(--gold)">uniquement quand <code>scrollY === 0</code></strong></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-1">
+            <article class="luxury-card h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true"><i class="bi bi-phone"></i></div>
+                <h3 class="card-title-sm mb-0">Design Responsive</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités responsive">
+                <li>Approche <strong style="color:var(--ivory)">mobile-first</strong> obligatoire</li>
+                <li>Taille de police minimum : <strong style="color:var(--ivory)">1rem (16px)</strong> pour tout le texte</li>
+                <li>Grille Bootstrap : 1 colonne (xs), 2 colonnes (md), 3-4 colonnes (lg+)</li>
+                <li>Images avec <code>max-width: 100%</code> et <code>height: auto</code></li>
+                <li>Test obligatoire sur : iPhone SE, iPad, Desktop 1280px+</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-2">
+            <article class="luxury-card h-100" style="border-color:rgba(201,168,76,0.4);background:rgba(201,168,76,0.04)">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="card-icon" aria-hidden="true" style="background:rgba(201,168,76,0.15)"><i class="bi bi-shield-star"></i></div>
+                <h3 class="card-title-sm mb-0" style="color:var(--gold)">Bonus — Admin</h3>
+              </div>
+              <ul class="luxury-list" aria-label="Fonctionnalités bonus admin">
+                <li>Accès admin sécurisé (mot de passe en JS)</li>
+                <li>Dashboard : statistiques simulées (produits, commandes…)</li>
+                <li>CRUD produits via modal (ajouter, modifier, supprimer)</li>
+                <li>Données stockées en <code>localStorage</code></li>
+                <li>Interface distincte (thème sombre différencié)</li>
+              </ul>
+            </article>
+          </div>
+
+        </div><!-- /row cards -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6 — COMPÉTENCES CCP1
+    ============================================================ -->
+    <section id="section-ccp1" class="section-wrap" aria-labelledby="ccp1-title" role="region">
+      <div class="container">
+
+        <div class="row section-intro">
+          <div class="col-lg-8 mx-auto text-center">
+            <div class="label-caps mb-2 fade-in" aria-hidden="true">Section V</div>
+            <h2 class="section-title mb-2 fade-in fade-in-delay-1" id="ccp1-title">Compétences CCP1 visées</h2>
+            <div class="gold-line mb-3 fade-in fade-in-delay-2" role="presentation"></div>
+            <p class="section-subtitle fade-in fade-in-delay-3">Carte détaillée des compétences professionnelles que ce projet vous fera acquérir</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 fade-in">
+            <div class="luxury-card h-100">
+              <span class="step-number" aria-hidden="true">CP1</span>
+              <h3 class="card-title-sm mt-2 mb-2">Maquetter une application web/web mobile</h3>
+              <div class="comp-progress mb-2" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Niveau de couverture CP1 : 85%">
+                <div class="comp-progress-bar" data-width="85"></div>
+              </div>
+              <p class="card-body-text mb-3">Couverture : <strong style="color:var(--gold)">85 %</strong></p>
+              <ul class="luxury-list" aria-label="Compétences CP1">
+                <li>Identifier les normes et conventions graphiques (charte CHRONO PRESTIGE)</li>
+                <li>Réaliser la maquette d'une interface adaptable avec des outils dédiés</li>
+                <li>Créer une interface adaptable selon le concept de <em>responsive design</em></li>
+                <li>Créer une charte graphique respectant l'image de la marque</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-4 fade-in fade-in-delay-1">
+            <div class="luxury-card h-100">
+              <span class="step-number" aria-hidden="true">CP2</span>
+              <h3 class="card-title-sm mt-2 mb-2">Réaliser une interface utilisateur web statique et adaptable</h3>
+              <div class="comp-progress mb-2" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Niveau de couverture CP2 : 100%">
+                <div class="comp-progress-bar" data-width="100"></div>
+              </div>
+              <p class="card-body-text mb-3">Couverture : <strong style="color:var(--gold)">100 %</strong></p>
+              <ul class="luxury-list" aria-label="Compétences CP2">
+                <li>Produire des pages web respectant les bonnes pratiques de qualité web</li>
+                <li>Intégrer les éléments d'une charte graphique avec HTML5 et CSS3</li>
+                <li>Utiliser un framework CSS (Bootstrap 5) pour l'adaptabilité</li>
+                <li>Tester et corriger une interface en respectant les normes WCAG 2.2</li>
+                <li>Optimiser les performances (Lighthouse ≥ 90%)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-4 fade-in fade-in-delay-2">
+            <div class="luxury-card h-100">
+              <span class="step-number" aria-hidden="true">CP3</span>
+              <h3 class="card-title-sm mt-2 mb-2">Développer une interface utilisateur web dynamique</h3>
+              <div class="comp-progress mb-2" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Niveau de couverture CP3 : 90%">
+                <div class="comp-progress-bar" data-width="90"></div>
+              </div>
+              <p class="card-body-text mb-3">Couverture : <strong style="color:var(--gold)">90 %</strong></p>
+              <ul class="luxury-list" aria-label="Compétences CP3">
+                <li>Écrire un algorithme et le traduire en script JavaScript</li>
+                <li>Développer les interactions utilisateur avec JavaScript</li>
+                <li>Réaliser des animations conformes à la charte graphique</li>
+                <li>Valider les données d'un formulaire côté client</li>
+                <li>Utiliser les API du navigateur (Web Audio, localStorage, IntersectionObserver)</li>
+              </ul>
+            </div>
+          </div>
+
+        </div><!-- /row -->
+
+        <!-- Critères d'évaluation Lighthouse -->
+        <div class="row mt-5 fade-in">
+          <div class="col-12">
+            <h3 class="card-title-sm mb-4" style="font-size:1.2rem;text-align:center">
+              <i class="bi bi-speedometer2 text-warning me-2" aria-hidden="true"></i>
+              Objectifs Lighthouse — Scores minimum attendus
+            </h3>
+            <div class="table-responsive">
+              <table class="luxury-table" aria-label="Scores Lighthouse attendus par catégorie">
+                <thead>
+                  <tr>
+                    <th scope="col">Catégorie Lighthouse</th>
+                    <th scope="col">Score Minimum</th>
+                    <th scope="col">Score Idéal</th>
+                    <th scope="col">Principales vérifications</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Catégorie"><i class="bi bi-lightning-charge text-warning me-1" aria-hidden="true"></i> Performance</td>
+                    <td data-label="Minimum"><span class="score-badge">90 %</span></td>
+                    <td data-label="Idéal"><span class="score-badge" style="background:rgba(50,200,100,0.1);color:#50C878;border-color:rgba(80,200,120,0.3)">100 %</span></td>
+                    <td data-label="Vérifications">LCP, CLS, FID, images optimisées, lazy loading</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Catégorie"><i class="bi bi-universal-access text-warning me-1" aria-hidden="true"></i> Accessibilité</td>
+                    <td data-label="Minimum"><span class="score-badge">95 %</span></td>
+                    <td data-label="Idéal"><span class="score-badge" style="background:rgba(50,200,100,0.1);color:#50C878;border-color:rgba(80,200,120,0.3)">100 %</span></td>
+                    <td data-label="Vérifications">Contrastes, alt, labels, navigation clavier, ARIA</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Catégorie"><i class="bi bi-patch-check text-warning me-1" aria-hidden="true"></i> Bonnes pratiques</td>
+                    <td data-label="Minimum"><span class="score-badge">90 %</span></td>
+                    <td data-label="Idéal"><span class="score-badge" style="background:rgba(50,200,100,0.1);color:#50C878;border-color:rgba(80,200,120,0.3)">100 %</span></td>
+                    <td data-label="Vérifications">HTTPS, console propre, images avec dimensions</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Catégorie"><i class="bi bi-search text-warning me-1" aria-hidden="true"></i> SEO</td>
+                    <td data-label="Minimum"><span class="score-badge">90 %</span></td>
+                    <td data-label="Idéal"><span class="score-badge" style="background:rgba(50,200,100,0.1);color:#50C878;border-color:rgba(80,200,120,0.3)">100 %</span></td>
+                    <td data-label="Vérifications">title, meta description, viewport, liens valides</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7 — RESSOURCES & LIENS
+    ============================================================ -->
+    <section id="section-ressources" class="section-wrap" aria-labelledby="ressources-title" role="region">
+      <div class="container">
+
+        <div class="row section-intro">
+          <div class="col-lg-8 mx-auto text-center">
+            <div class="label-caps mb-2 fade-in" aria-hidden="true">Section VI</div>
+            <h2 class="section-title mb-2 fade-in fade-in-delay-1" id="ressources-title">Ressources &amp; liens utiles</h2>
+            <div class="gold-line mb-3 fade-in fade-in-delay-2" role="presentation"></div>
+            <p class="section-subtitle fade-in fade-in-delay-3">Toutes les ressources officielles dont vous aurez besoin pour réussir ce projet</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- HTML / CSS -->
+          <div class="col-md-6 col-xl-4 fade-in">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-filetype-html text-warning me-2" aria-hidden="true"></i>HTML5 &amp; CSS3</h3>
+              <nav aria-label="Ressources HTML et CSS">
+                <a class="resource-link" href="https://developer.mozilla.org/fr/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-book" aria-hidden="true"></i>
+                  <div><span class="link-cat">Référence</span><span class="link-name">MDN — HTML5 Éléments</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://developer.mozilla.org/fr/docs/Web/CSS" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-palette" aria-hidden="true"></i>
+                  <div><span class="link-cat">Référence</span><span class="link-name">MDN — Propriétés CSS3</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-layout-three-columns" aria-hidden="true"></i>
+                  <div><span class="link-cat">Guide</span><span class="link-name">CSS-Tricks — Guide Flexbox</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-check2-all" aria-hidden="true"></i>
+                  <div><span class="link-cat">Outil</span><span class="link-name">W3C — Validateur HTML</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-check2-all" aria-hidden="true"></i>
+                  <div><span class="link-cat">Outil</span><span class="link-name">W3C — Validateur CSS</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+              </nav>
+            </div>
+          </div>
+
+          <!-- Bootstrap -->
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-1">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-bootstrap text-warning me-2" aria-hidden="true"></i>Bootstrap 5.3</h3>
+              <nav aria-label="Ressources Bootstrap">
+                <a class="resource-link" href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-book" aria-hidden="true"></i>
+                  <div><span class="link-cat">Documentation</span><span class="link-name">Bootstrap 5.3 — Introduction</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://getbootstrap.com/docs/5.3/layout/grid/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-grid-3x3" aria-hidden="true"></i>
+                  <div><span class="link-cat">Mise en page</span><span class="link-name">Bootstrap — Système de Grille</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://getbootstrap.com/docs/5.3/components/modal/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-window" aria-hidden="true"></i>
+                  <div><span class="link-cat">Composant</span><span class="link-name">Bootstrap — Modal</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://getbootstrap.com/docs/5.3/components/navbar/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-menu-button-wide" aria-hidden="true"></i>
+                  <div><span class="link-cat">Composant</span><span class="link-name">Bootstrap — Navbar</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://cdnjs.com/libraries/bootstrap" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-cloud-download" aria-hidden="true"></i>
+                  <div><span class="link-cat">CDN</span><span class="link-name">cdnjs — Bootstrap 5.3.0</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+              </nav>
+            </div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-2">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-filetype-js text-warning me-2" aria-hidden="true"></i>JavaScript ES6+</h3>
+              <nav aria-label="Ressources JavaScript">
+                <a class="resource-link" href="https://javascript.info/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-book" aria-hidden="true"></i>
+                  <div><span class="link-cat">Tutoriel complet</span><span class="link-name">javascript.info — Cours JS Modern</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://developer.mozilla.org/fr/docs/Web/API/Intersection_Observer_API" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-eye" aria-hidden="true"></i>
+                  <div><span class="link-cat">API</span><span class="link-name">MDN — Intersection Observer</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://developer.mozilla.org/fr/docs/Web/API/Web_Audio_API" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-music-note-beamed" aria-hidden="true"></i>
+                  <div><span class="link-cat">API</span><span class="link-name">MDN — Web Audio API</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://developer.mozilla.org/fr/docs/Web/API/Window/localStorage" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-hdd" aria-hidden="true"></i>
+                  <div><span class="link-cat">API</span><span class="link-name">MDN — localStorage</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+              </nav>
+            </div>
+          </div>
+
+          <!-- Design / Fonts -->
+          <div class="col-md-6 col-xl-4 fade-in">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-type text-warning me-2" aria-hidden="true"></i>Design &amp; Typographie</h3>
+              <nav aria-label="Ressources design">
+                <a class="resource-link" href="https://fonts.google.com" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-fonts" aria-hidden="true"></i>
+                  <div><span class="link-cat">Polices d'écriture</span><span class="link-name">Google Fonts — Bibliothèque complète</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://icons.getbootstrap.com" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-icons" aria-hidden="true"></i>
+                  <div><span class="link-cat">Icônes</span><span class="link-name">Bootstrap Icons — 2000+ icônes SVG</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://coolors.co" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-palette" aria-hidden="true"></i>
+                  <div><span class="link-cat">Palette couleurs</span><span class="link-name">Coolors.co — Générateur de palettes</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://cssgradient.io" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-droplet-half" aria-hidden="true"></i>
+                  <div><span class="link-cat">Générateur CSS</span><span class="link-name">CSS Gradient — Dégradés visuels</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+              </nav>
+            </div>
+          </div>
+
+          <!-- Accessibilité -->
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-1">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-universal-access text-warning me-2" aria-hidden="true"></i>Accessibilité &amp; SEO</h3>
+              <nav aria-label="Ressources accessibilité et SEO">
+                <a class="resource-link" href="https://www.w3.org/WAI/WCAG22/quickref/" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-shield-check" aria-hidden="true"></i>
+                  <div><span class="link-cat">Norme internationale</span><span class="link-name">WCAG 2.2 — Guide de référence rapide</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://wave.webaim.org" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-eye" aria-hidden="true"></i>
+                  <div><span class="link-cat">Outil d'audit</span><span class="link-name">WAVE — Évaluateur d'accessibilité</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://contrast-ratio.com" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-circle-half" aria-hidden="true"></i>
+                  <div><span class="link-cat">Outil</span><span class="link-name">Contrast Ratio — Vérificateur de contraste</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://schema.org/WebPage" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                  <div><span class="link-cat">SEO</span><span class="link-name">Schema.org — Données structurées</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+              </nav>
+            </div>
+          </div>
+
+          <!-- Outils Dev -->
+          <div class="col-md-6 col-xl-4 fade-in fade-in-delay-2">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-tools text-warning me-2" aria-hidden="true"></i>Outils de Développement</h3>
+              <nav aria-label="Ressources outils de développement">
+                <a class="resource-link" href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-code-slash" aria-hidden="true"></i>
+                  <div><span class="link-cat">Éditeur de code</span><span class="link-name">VS Code — Téléchargement gratuit</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://developer.chrome.com/docs/devtools/overview" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-bug" aria-hidden="true"></i>
+                  <div><span class="link-cat">Navigateur</span><span class="link-name">Chrome DevTools — Guide officiel</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://git-scm.com/docs" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-git" aria-hidden="true"></i>
+                  <div><span class="link-cat">Versionning</span><span class="link-name">Git — Documentation officielle</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+                <a class="resource-link" href="https://caniuse.com" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-browser-chrome" aria-hidden="true"></i>
+                  <div><span class="link-cat">Compatibilité</span><span class="link-name">Can I Use — Support navigateurs</span></div>
+                  <i class="bi bi-arrow-up-right-square" aria-hidden="true"></i>
+                </a>
+              </nav>
+            </div>
+          </div>
+
+        </div><!-- /row ressources -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8 — LIVRABLES & ÉVALUATION
+    ============================================================ -->
+    <section id="section-livrables" class="section-wrap" aria-labelledby="livrables-title" role="region">
+      <div class="container">
+
+        <div class="row section-intro">
+          <div class="col-lg-8 mx-auto text-center">
+            <div class="label-caps mb-2 fade-in" aria-hidden="true">Section VII</div>
+            <h2 class="section-title mb-2 fade-in fade-in-delay-1" id="livrables-title">Livrables &amp; critères d'évaluation</h2>
+            <div class="gold-line mb-3 fade-in fade-in-delay-2" role="presentation"></div>
+            <p class="section-subtitle fade-in fade-in-delay-3">Ce que vous devez remettre et comment votre travail sera noté</p>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+
+          <div class="col-md-6 fade-in">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-folder-check text-warning me-2" aria-hidden="true"></i>Ce que vous rendez</h3>
+              <ol class="ps-3" style="color:var(--pearl);font-size:1rem;line-height:2">
+                <li>Un dossier compressé (.zip) organisé comme suit :
+                  <ul style="margin-top:0.5rem;margin-bottom:0.5rem">
+                    <li><code>index.html</code> — page principale</li>
+                    <li><code>assets/css/</code> — feuille(s) de style</li>
+                    <li><code>assets/js/</code> — script(s) JavaScript</li>
+                    <li><code>assets/images/</code> — images optimisées</li>
+                  </ul>
+                </li>
+                <li>Un lien vers votre dépôt <strong style="color:var(--ivory)">GitHub</strong> (avec au moins 5 commits)</li>
+                <li>Un rapport Lighthouse en capture d'écran (4 scores)</li>
+                <li>Un fichier <code>README.md</code> présentant le projet</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="col-md-6 fade-in fade-in-delay-2">
+            <div class="luxury-card h-100">
+              <h3 class="card-title-sm mb-3"><i class="bi bi-camera-video text-warning me-2" aria-hidden="true"></i>Présentation orale</h3>
+              <p style="font-size:1rem;color:var(--silver);margin-bottom:1rem">Chaque stagiaire (ou binôme) effectue une présentation de <strong style="color:var(--ivory)">5 à 10 minutes</strong> devant le groupe, incluant :</p>
+              <ul class="luxury-list" aria-label="Éléments de la présentation orale">
+                <li>Démonstration live du site sur navigateur</li>
+                <li>Explication d'une fonctionnalité JavaScript au choix</li>
+                <li>Présentation du rapport Lighthouse et corrections effectuées</li>
+                <li>Retour personnel sur les difficultés rencontrées</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Grille de notation -->
+        <div class="row fade-in">
+          <div class="col-12">
+            <h3 class="card-title-sm mb-4 text-center" style="font-size:1.2rem">Grille de notation</h3>
+            <div class="table-responsive">
+              <table class="luxury-table" aria-label="Grille de notation du projet">
+                <thead>
+                  <tr>
+                    <th scope="col">Critère</th>
+                    <th scope="col">Compétence</th>
+                    <th scope="col">Points</th>
+                    <th scope="col">Éléments évalués</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Critère">Structure HTML5</td>
+                    <td data-label="Compétence">CP2</td>
+                    <td data-label="Points"><span class="score-badge">20 pts</span></td>
+                    <td data-label="Éléments">Sémantique, ARIA roles, hiérarchie titres, méta SEO</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Critère">Design CSS3</td>
+                    <td data-label="Compétence">CP1 / CP2</td>
+                    <td data-label="Points"><span class="score-badge">20 pts</span></td>
+                    <td data-label="Éléments">Variables CSS, charte graphique, animations, qualité visuelle</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Critère">Responsive Design</td>
+                    <td data-label="Compétence">CP2</td>
+                    <td data-label="Points"><span class="score-badge">15 pts</span></td>
+                    <td data-label="Éléments">Mobile-first, Bootstrap grille, ≥ 3 breakpoints testés</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Critère">JavaScript interactif</td>
+                    <td data-label="Compétence">CP3</td>
+                    <td data-label="Points"><span class="score-badge">20 pts</span></td>
+                    <td data-label="Éléments">Filtres, panier, formulaire, bouton ascenseur, animations</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Critère">Qualité Lighthouse</td>
+                    <td data-label="Compétence">CP2 / CP3</td>
+                    <td data-label="Points"><span class="score-badge">15 pts</span></td>
+                    <td data-label="Éléments">Performance, Accessibilité, Bonnes pratiques, SEO (≥ 90%)</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Critère">Présentation orale</td>
+                    <td data-label="Compétence">Transversal</td>
+                    <td data-label="Points"><span class="score-badge">10 pts</span></td>
+                    <td data-label="Éléments">Clarté, démo, explication technique, retour d'expérience</td>
+                  </tr>
+                  <tr style="background:rgba(201,168,76,0.05)">
+                    <td data-label="Critère" style="color:var(--gold)"><strong>BONUS — Admin</strong></td>
+                    <td data-label="Compétence">CP3</td>
+                    <td data-label="Points"><span class="score-badge" style="background:rgba(201,168,76,0.15);color:var(--gold-light)">+10 pts</span></td>
+                    <td data-label="Éléments">Interface d'administration fonctionnelle avec CRUD</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9 — CONCLUSION
+    ============================================================ -->
+    <section id="section-conclusion" class="section-wrap" aria-labelledby="conclusion-title" role="region">
+      <div class="container position-relative" style="z-index:1">
+
+        <div class="row section-intro">
+          <div class="col-lg-8 mx-auto text-center">
+            <div class="label-caps mb-2 fade-in" aria-hidden="true">Conclusion</div>
+            <h2 class="section-title mb-2 fade-in fade-in-delay-1" id="conclusion-title">Votre premier chef-d'Œuvre numérique</h2>
+            <div class="gold-line mb-3 fade-in fade-in-delay-2" role="presentation"></div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-10 mx-auto">
+
+            <div class="fade-in">
+              <p class="section-subtitle text-center mb-5" style="font-style:italic;font-size:clamp(1rem,2.5vw,1.3rem);line-height:1.8">
+                Ce projet n'est pas simplement un exercice de formation. C'est votre première page web professionnelle,<br class="d-none d-md-inline">
+                votre première preuve tangible de compétence aux yeux d'un employeur.
+              </p>
+            </div>
+
+            <div class="row g-4 mb-5">
+              <div class="col-md-6 fade-in">
+                <blockquote class="luxury-quote h-100">
+                  <p>Quand vous ouvrirez votre navigateur et que vous verrez pour la première fois votre page CHRONO PRESTIGE s'afficher avec ses dorures, ses animations et son catalogue interactif, vous ressentirez quelque chose de particulier : la fierté du créateur. <br> Cette sensation, c'est le carburant de toute une carrière de développeur.</p> 
+                  <cite>— Jean-Claude Lugo, Formateur DWWM · MODE 83</cite>
+                </blockquote>
+              </div>
+              <div class="col-md-6 fade-in fade-in-delay-2">
+                <div class="luxury-card h-100" style="display:flex;flex-direction:column;justify-content:space-between">
+                  <div>
+                    <h3 class="card-title-sm mb-3"><i class="bi bi-rocket-takeoff text-warning me-2" aria-hidden="true"></i>Pour aller plus loin</h3>
+                    <p style="font-size:1rem;color:var(--silver);line-height:1.7;margin-bottom:1rem">Une fois ce projet validé, vous serez prêts à aborder le CCP2 : développement de composants d'accès aux données côté serveur avec PHP, MySQL et des frameworks modernes.</p>
+                  </div>
+                  <ul class="check-list mt-2" aria-label="Prochaines étapes">
+                    <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Mettre votre projet sur GitHub Pages pour le montrer</span></li>
+                    <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>L'ajouter à votre portfolio de développeur</span></li>
+                    <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Préparer votre dossier professionnel pour le jury final</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Final message -->
+            <div class="text-center fade-in">
+              <div style="background:linear-gradient(135deg,var(--carbon),var(--graphite));border:var(--border-gold);border-radius:var(--radius-lg);padding:clamp(2rem,5vw,3.5rem);position:relative;overflow:hidden">
+                <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(201,168,76,0.06),transparent 60%);pointer-events:none"></div>
+                <div class="position-relative">
+                  <div aria-hidden="true" style="font-family:var(--font-alt);font-size:4rem;color:rgba(201,168,76,0.15);line-height:1;margin-bottom:0.5rem">&amp;</div>
+                  <h3 style="font-family:var(--font-serif);font-size:clamp(1.4rem,4vw,2.2rem);color:var(--ivory);margin-bottom:1rem">Bon courage à vous tous !</h3>
+                  <p style="font-family:var(--font-alt);font-size:clamp(1rem,2vw,1.2rem);color:var(--silver);font-style:italic;line-height:1.8;max-width:600px;margin:0 auto 1.5rem">
+                    N'oubliez jamais : chaque grand développeur a, un jour, écrit son premier <br> <code style="font-style:normal;color:var(--gold)">Hello, World</code>. <br> Le vôtre est une montre de luxe. Vous avez du goût.
+                  </p>
+                  <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <span class="tech-badge"><i class="bi bi-geo-alt" aria-hidden="true"></i> MODE 83 · Draguignan, Var</span>
+                    <span class="tech-badge">
+                      <i class="bi bi-calendar3" aria-hidden="true"></i> 
+                      <span id="annee"></span> ·  DWWM CCP1 · Formation niveau 5
+                    </span>
+                    <span class="tech-badge"><i class="bi bi-person" aria-hidden="true"></i> J.-C. Lugo · Formateur</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main><!-- /main -->
+
+  <!-- ================================================================
+       FOOTER
+  ================================================================ -->
+  <footer id="main-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4 mb-4">
+
+        <div class="col-lg-4">
+          <p class="footer-brand">Mode <em>83</em></p>
+          <p class="footer-tagline mb-3">Centre de Formation Numérique · Depuis 1990</p>
+          <p style="font-size:1rem;color:var(--silver);line-height:1.7">
+            Organisme de formation spécialisé dans les métiers du numérique, la médiation digitale et le développement web. Situé au cœur du Var, à Draguignan.
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h3 style="font-family:var(--font-sans);font-size:1rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem">Navigation rapide</h3>
+          <nav aria-label="Navigation du pied de page">
+            <a class="footer-link" href="#section-intro">Introduction</a>
+            <a class="footer-link" href="#section-contexte">Contexte pédagogique</a>
+            <a class="footer-link" href="#section-projet">Présentation du projet</a>
+            <a class="footer-link" href="#section-technologies">Technologies</a>
+            <a class="footer-link" href="#section-fonctionnalites">Fonctionnalités</a>
+            <a class="footer-link" href="#section-ccp1">Compétences CCP1</a>
+          </nav>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h3 style="font-family:var(--font-sans);font-size:1rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem">Ressources &amp; Outils</h3>
+          <nav aria-label="Liens ressources du pied de page">
+            <a class="footer-link" href="#section-ressources">Toutes les ressources</a>
+            <a class="footer-link" href="#section-livrables">Livrables &amp; Notation</a>
+            <a class="footer-link" href="#section-conclusion">Conclusion</a>
+            <a class="footer-link" href="https://developer.mozilla.org/fr/" target="_blank" rel="noopener noreferrer">MDN Web Docs <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true" style="font-size:0.75rem"></i></a>
+            <a class="footer-link" href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener noreferrer">Bootstrap 5.3 Docs <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true" style="font-size:0.75rem"></i></a>
+          </nav>
+        </div>
+
+      </div>
+
+      <div class="footer-copy d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <p style="margin:0;font-size:1rem;color:var(--silver)">
+          &copy; <span id="current-year"></span> MODE 83 · Draguignan · Cahier des charges CHRONO PRESTIGE
+        </p>
+        <p style="margin:0;font-size:1rem;color:var(--silver)">
+          Formation DWWM · Titre Professionnel Niveau 5 · CCP1
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       BOUTON RETOUR HAUT — EFFET ASCENSEUR
+  ================================================================ -->
+  <button id="btn-top"
+          type="button"
+          aria-label="Retour en haut de page"
+          title="Retour en haut de page">
+    <i class="bi bi-chevron-up" id="btn-top-arrow" aria-hidden="true"></i>
+    <span id="btn-top-floor" aria-hidden="true">▲</span>
+  </button>
+
+  <!-- ================================================================
+       Bootstrap 5.3.0 JS Bundle (inclut Popper)
+  ================================================================ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+
+  <script src="js/script.js"></script>
+
+  <script>
+  
+  </script>
+
+
+   <script>
+    // Récupère l'année actuelle du système
+    const anneeActuelle = new Date().getFullYear();
+
+    // Insère l'année dans l'élément HTML
+    document.getElementById("annee").textContent = anneeActuelle;
+  </script>
+
+</body>
+</html>
